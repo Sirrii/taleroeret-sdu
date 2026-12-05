@@ -15,8 +15,8 @@
     <a class="skip-link" href="#indhold">Gå til indhold</a>
     <header class="topbar">
         <a class="brand" href="#top" aria-label="Talerøret — forsiden">
-            <img src="{{ asset('images/taleroeret-round.png') }}" alt="">
-            <span><strong>Talerøret</strong><small>Studenterpartiet på SDU</small></span>
+            <img src="{{ asset('images/taleroeret-round.png') }}?v=2" alt="">
+            <span><strong>Talerøret</strong><small>Din stemme på SDU</small></span>
         </a>
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Åbn menu"><span></span><span></span></button>
         <nav id="main-nav" class="nav-links" aria-label="Hovedmenu">
@@ -40,7 +40,7 @@
             <div class="hero-art" aria-label="Talerørets logo i fokus">
                 <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
                 <span class="art-note note-top">LYT TIL<br>HINANDEN</span>
-                <img class="hero-logo" src="{{ asset('images/taleroeret-round.png') }}" alt="Talerørets runde logo med et stiliseret talerør">
+                <img class="hero-logo" src="{{ asset('images/taleroeret-round.png') }}?v=2" alt="Talerørets runde logo med et stiliseret talerør">
                 <span class="art-note note-bottom">ALLE STEMMER<br>HAR EN PLADS</span>
                 <span class="hero-index">SDU · ODENSE · 2026</span>
             </div>
@@ -94,14 +94,14 @@
         </section>
 
         <section class="join" id="vaer-med">
-            <div class="join-mark"><img src="{{ asset('images/taleroeret-round.png') }}" alt=""></div>
+            <div class="join-mark"><img src="{{ asset('images/taleroeret-round.png') }}?v=2" alt=""></div>
             <div class="join-text"><p class="eyebrow">03 · Det begynder med dig</p><h2>Hvad ville du<br><em>ændre på SDU?</em></h2><p>Du behøver ikke have en færdig plan. En samtale, et spørgsmål eller en idé er et godt sted at starte.</p><a class="button-link" href="#kontakt">Fortæl os det <span>↗</span></a></div>
             <div class="join-side">Alle stemmer<br>har en plads.<span>— Talerøret</span></div>
         </section>
     </main>
 
     <footer class="footer" id="kontakt">
-        <a class="brand brand-footer" href="#top"><img src="{{ asset('images/taleroeret-round.png') }}" alt=""><span><strong>Talerøret</strong><small>Din stemme på SDU</small></span></a>
+        <a class="brand brand-footer" href="#top"><img src="{{ asset('images/taleroeret-round.png') }}?v=2" alt=""><span><strong>Talerøret</strong><small>Din stemme på SDU</small></span></a>
         <p>Et studenterparti på Syddansk Universitet.<br>Kontaktoplysninger og sociale links tilføjes her.</p>
         <div class="footer-links"><a href="#vaer-med">Vær med ↗</a><a href="#top">Til toppen ↑</a></div>
         <span class="copyright">© {{ date('Y') }} Talerøret</span>
