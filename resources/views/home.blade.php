@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#fff8e9">
-    <meta name="description" content="Talerøret er det nye studenterparti på SDU. Din stemme på SDU.">
+    <meta name="description" content="Vi er Talerøret, et studenterparti på SDU. Vi arbejder for, at alle studerende bliver hørt.">
     <title>Talerøret — Din stemme på SDU</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,8 +88,8 @@
         <section class="photo-break">
             <div class="photo-caption"><span>ET SDU MED PLADS TIL FLERE</span><span>ODENSE · SØNDERBORG · KOLDING · ESBJERG</span></div>
             <div class="photo-frame">
-                <div class="photo-art"><span class="photo-shape shape-a"></span><span class="photo-shape shape-b"></span><span class="photo-shape shape-c"></span><span class="photo-placeholder">Her skal jeres<br>mennesker og øjeblikke<br>have plads.</span><span class="photo-mark">T</span></div>
-                <p class="photo-note">Et billede fra jeres hverdag på SDU kan sættes ind her.</p>
+                <div class="photo-art"><span class="photo-shape shape-a"></span><span class="photo-shape shape-b"></span><span class="photo-shape shape-c"></span><span class="photo-placeholder">Her skal vi have<br>et billede fra Talerørets<br>hverdag på SDU.</span><span class="photo-mark">T</span></div>
+                <p class="photo-note">Her skal vi indsætte et billede fra en aktivitet på SDU, hvor vores fællesskab kan ses.</p>
             </div>
         </section>
 
@@ -102,7 +102,7 @@
 
     <footer class="footer" id="kontakt">
         <a class="brand brand-footer" href="#top"><img src="{{ asset('images/taleroeret-round.png') }}?v=2" alt=""><span><strong>Talerøret</strong><small>Din stemme på SDU</small></span></a>
-        <p>Et studenterparti på Syddansk Universitet.<br>Kontaktoplysninger og sociale links tilføjes her.</p>
+        <p>Et studenterparti på Syddansk Universitet.<br>Her skal vi tilføje vores kontaktoplysninger og links til sociale medier.</p>
         <div class="footer-links"><a href="#vaer-med">Vær med ↗</a><a href="#top">Til toppen ↑</a></div>
         <span class="copyright">© {{ date('Y') }} Talerøret</span>
     </footer>
