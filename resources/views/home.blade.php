@@ -21,7 +21,9 @@
         </a>
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Åbn menu"><span></span><span></span></button>
         <nav id="main-nav" class="nav-links" aria-label="Hovedmenu">
-            <a href="#maerkesager">Det kæmper vi for</a>\n            <a href="#fakulteter">Fakulteter</a>
+            <a href="#maerkesager">Det kæmper vi for</a>
+            <a href="#arbejde">Sådan arbejder vi</a>
+            <a href="#fakulteter">Fakulteter</a>
             <a href="#om-os">Hvem er vi?</a>
             <a href="#vaer-med">Vær med</a>
             <a class="nav-cta nav-cta-team" href="{{ route('holdet') }}">Mød holdet <span aria-hidden="true">↗</span></a>
