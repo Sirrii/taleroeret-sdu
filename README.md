@@ -13,7 +13,7 @@
 composer install
 cp .env.example .env
 php artisan key:generate
-docker compose up -d db
+docker compose up -d --wait db
 php artisan migrate
 php artisan serve
 ```
