@@ -81,10 +81,10 @@
             <div class="section-label"><span>02</span><span>Kandidater</span></div>
             <div class="team-candidates-heading">
                 <h2>De stillede op<br><em>for flere stemmer.</em></h2>
-                <p>Bayram, Heena og Samiro stillede op ved fakultetsvalget for HUM og SAMF, men blev ikke valgt ind denne gang. Deres stemmer og engagement er stadig en del af Talerørets fortælling.</p>
+                <p>Bayram, Heena og Samiro stillede op ved fakultetsvalget, men fik ikke en plads i HUM eller SAMF denne gang.</p>
             </div>
-            <div class="candidate-list" aria-label="Kandidater fra HUM og SAMF">
-                <article class="candidate-card"><span>HUM · SAMF</span><h3>Bayram</h3></article>
+            <div class="candidate-list" aria-label="Kandidater">
+                <article class="candidate-card"><span>KANDIDAT</span><h3>Bayram</h3></article>
                 <article class="candidate-card"><span>HUM · SAMF</span><h3>Heena</h3></article>
                 <article class="candidate-card"><span>HUM · SAMF</span><h3>Samiro</h3></article>
             </div>
