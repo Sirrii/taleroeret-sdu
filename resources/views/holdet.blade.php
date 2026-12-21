@@ -117,6 +117,13 @@
                     </ul>
                 </section>
 
+                <section class="candidate-group" data-faculty="sso" aria-labelledby="candidates-sso-title">
+                    <div class="candidate-group-heading"><span>SSO</span><h3 id="candidates-sso-title">Studenterorganisation</h3></div>
+                    <ul>
+                        <li><strong>Samira</strong><small>Kandidat · SSO</small></li>
+                    </ul>
+                </section>
+
                 <section class="candidate-group" data-faculty="sund" aria-labelledby="candidates-sund-title">
                     <div class="candidate-group-heading"><span>SUND</span><h3 id="candidates-sund-title">Sundhedsvidenskab</h3></div>
                     <ul>
