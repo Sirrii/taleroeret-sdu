@@ -1,7 +1,5 @@
 # Talerøret på SDU
 
-Laravel-kildekoden til Talerørets hjemmeside. Siden er bygget som en let, responsiv præsentationsside med mærkesager, kontakt og plads til egne campusbilleder.
-
 ## Krav
 
 - PHP 8.3 eller nyere
