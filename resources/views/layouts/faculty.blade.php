@@ -21,10 +21,18 @@
         </a>
         <nav class="faculty-nav" aria-label="Hovedmenu">
             <a href="{{ route('home') }}#maerkesager">Mærkesager</a>
-            <a href="{{ route('home') }}#fakulteter">Alle fakulteter</a>
+            <a href="{{ route('home') }}#vaer-med">Vær med</a>
             <a class="nav-cta" href="{{ route('home') }}#kontakt">Tag fat i os ↗</a>
         </nav>
     </header>
+
+    <nav class="faculty-top-nav" aria-label="Vælg fakultet">
+        @foreach ($allFaculties as $slug => $item)
+            <a class="faculty-top-link{{ $slug === request()->route('faculty') ? ' is-current' : '' }}" href="{{ route('faculties.show', ['faculty' => $slug]) }}" style="--tab-bg: {{ $item['background'] }}; --tab-ink: {{ $item['ink'] }}; --tab-accent: {{ $item['accent'] }};" @if ($slug === request()->route('faculty')) aria-current="page" @endif>
+                <span>{{ $item['code'] }}</span><strong>{{ $item['name'] }}</strong>
+            </a>
+        @endforeach
+    </nav>
 
     <main id="indhold">
         <section class="faculty-hero">
@@ -56,17 +64,7 @@
             </div>
         </section>
 
-        <section class="faculty-switch" aria-labelledby="faculty-switch-title">
-            <div class="section-label"><span>02</span><span>På tværs af SDU</span></div>
-            <h2 id="faculty-switch-title">Vælg et andet<br><em>fakultet.</em></h2>
-            <div class="faculty-choice-grid">
-                @foreach ($allFaculties as $slug => $item)
-                    <a class="faculty-choice faculty-choice-{{ $slug }}{{ $slug === request()->route('faculty') ? ' is-current' : '' }}" href="{{ route('faculties.show', ['faculty' => $slug]) }}" @if ($slug === request()->route('faculty')) aria-current="page" @endif>
-                        <span>{{ $item['code'] }}</span><strong>{{ $item['name'] }}</strong><b aria-hidden="true">↗</b>
-                    </a>
-                @endforeach
-            </div>
-        </section>
+
     </main>
 
     <footer class="footer">
