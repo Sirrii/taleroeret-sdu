@@ -31,7 +31,7 @@
 
     <main id="indhold">
         <section class="hero" id="top">
-            <div class="hero-copy">
+            <div class="hero-copy" data-reveal>
                 <p class="eyebrow"><span class="eyebrow-dot"></span> Et nyt studenterparti på SDU</p>
                 <h1>Din stemme<br><em>skal kunne</em><br>høres.</h1>
                 <div class="hero-bottom">
@@ -39,7 +39,7 @@
                     <a class="round-link" href="#maerkesager" aria-label="Læs vores mærkesager">↓</a>
                 </div>
             </div>
-            <div class="hero-art" aria-label="Talerørets logo i fokus">
+            <div class="hero-art" aria-label="Talerørets logo i fokus" data-reveal>
                 <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
                 <span class="art-note note-top">LYT TIL<br>HINANDEN</span>
                 <img class="hero-logo" src="{{ asset('images/taleroeret-round.png') }}?v=2" alt="Talerørets runde logo med et stiliseret talerør">
@@ -49,7 +49,7 @@
             <div class="hero-ticker" aria-hidden="true"><span>Din stemme på SDU</span><i>✳</i><span>Plads til flere</span><i>✳</i><span>Sammen skaber vi forandring</span><i>✳</i></div>
         </section>
 
-        <section class="manifesto" id="om-os">
+        <section class="manifesto" id="om-os" data-reveal>
             <div class="section-label"><span>01</span><span>Hvorfor Talerøret?</span></div>
             <div class="manifesto-content">
                 <h2>Et universitet<br>bliver stærkere,<br><em>når alle kan mærke</em><br>at de hører til.</h2>
@@ -62,24 +62,24 @@
             </div>
         </section>
 
-        <section class="causes" id="maerkesager">
+        <section class="causes" id="maerkesager" data-reveal>
             <div class="causes-heading">
                 <div class="section-label section-label-light"><span>02</span><span>Vores mærkesager</span></div>
                 <h2>Et bedre<br>studieliv er<br><em>noget, vi skaber.</em></h2>
                 <p>Tre løfter. Én fælles retning: et SDU, der giver plads til hele dig.</p>
             </div>
             <div class="cause-list">
-                <article class="cause-card cause-yellow">
+                <article class="cause-card cause-yellow" data-reveal>
                     <div class="cause-number">01 <span>TRIVSEL</span></div>
                     <div class="cause-main"><h3>Et studieliv,<br>man kan holde til.</h3><p>Trivsel skal ikke være et ekstra fag, du selv skal løse. Vi vil styrke fællesskaber, gøre hjælpen lettere at finde og tage presset alvorligt — også før det bliver for meget.</p></div>
                     <span class="cause-symbol">↗</span>
                 </article>
-                <article class="cause-card cause-cream">
+                <article class="cause-card cause-cream" data-reveal>
                     <div class="cause-number">02 <span>INDDRAGELSE</span></div>
                     <div class="cause-main"><h3>Din erfaring skal<br>kunne flytte noget.</h3><p>Studerende skal med, når beslutninger bliver til. Vi vil gøre vejen fra idé til indflydelse tydeligere, så repræsentation ikke kun er for dem, der allerede kender systemet.</p></div>
                     <span class="cause-symbol">✳</span>
                 </article>
-                <article class="cause-card cause-lilac">
+                <article class="cause-card cause-lilac" data-reveal>
                     <div class="cause-number">03 <span>FÆLLESSKAB</span></div>
                     <div class="cause-main"><h3>Plads til at være<br>forskellige sammen.</h3><p>Ingen skal føle sig som gæst på sit eget universitet. Vi arbejder for tilgængelige fællesskaber, respekt for forskellige liv og flere naturlige mødesteder på tværs.</p></div>
                     <span class="cause-symbol">↘</span>
@@ -87,7 +87,7 @@
             </div>
         </section>
 
-        <section class="faculty-switcher" id="fakulteter">
+        <section class="faculty-switcher" id="fakulteter" data-reveal>
             <div class="faculty-copy">
                 <p class="eyebrow"><span class="eyebrow-dot"></span> På tværs af SDU</p>
                 <h2>Fem fakulteter.<br><em>Én fælles stemme.</em></h2>
@@ -105,15 +105,36 @@
             </div>
         </section>
 
-        <section class="photo-break">
-            <div class="photo-caption"><span>ET SDU MED PLADS TIL FLERE</span><span>ODENSE · SØNDERBORG · KOLDING · ESBJERG</span></div>
-            <div class="photo-frame">
-                <div class="photo-art"><span class="photo-shape shape-a"></span><span class="photo-shape shape-b"></span><span class="photo-shape shape-c"></span><span class="photo-placeholder">Her skal vi have<br>et billede fra Talerørets<br>hverdag på SDU.</span><span class="photo-mark">T</span></div>
-                <p class="photo-note">Her skal vi indsætte et billede fra en aktivitet på SDU, hvor vores fællesskab kan ses.</p>
+        <section class="work-section" id="arbejde" aria-labelledby="work-title">
+            <div class="work-topline"><span>03 · Talerøret i arbejde</span><span>FRA STEMME TIL HANDLING</span></div>
+            <div class="work-intro" data-reveal>
+                <h2 id="work-title">Det begynder<br>med at <em>lytte.</em></h2>
+                <p>Et stærkere studieliv bliver til, når erfaringer får plads, bliver samlet og fulgt op. Det er den retning, vi vil arbejde i — på tværs af SDU.</p>
             </div>
+            <div class="work-steps">
+                <article class="work-step work-step-listen" data-reveal>
+                    <span class="work-step-number">01</span><span class="work-step-label">LYT</span>
+                    <h3>Giv plads<br>til erfaringer.</h3>
+                    <p>Vi vil tage udgangspunkt i det, studerende selv oplever i deres hverdag.</p>
+                    <span class="work-step-mark" aria-hidden="true">◌</span>
+                </article>
+                <article class="work-step work-step-gather" data-reveal>
+                    <span class="work-step-number">02</span><span class="work-step-label">SAML</span>
+                    <h3>Find det,<br>vi kan løfte sammen.</h3>
+                    <p>Perspektiver fra forskellige fag og campusser skal kunne mødes.</p>
+                    <span class="work-step-mark" aria-hidden="true">✳</span>
+                </article>
+                <article class="work-step work-step-follow" data-reveal>
+                    <span class="work-step-number">03</span><span class="work-step-label">FØLG OP</span>
+                    <h3>Lad idéer<br>bevæge sig videre.</h3>
+                    <p>Vi vil gøre vejen fra en idé til næste skridt mere tydelig.</p>
+                    <span class="work-step-mark" aria-hidden="true">↗</span>
+                </article>
+            </div>
+            <div class="work-bottom"><span>ET FÆLLESSKAB PÅ TVÆRS</span><a class="text-link" href="{{ route('holdet') }}">Mød menneskene bag <span>↗</span></a></div>
         </section>
 
-        <section class="join" id="vaer-med">
+        <section class="join" id="vaer-med" data-reveal>
             <div class="join-mark"><img src="{{ asset('images/taleroeret-round.png') }}?v=2" alt=""></div>
             <div class="join-text"><p class="eyebrow">03 · Det begynder med dig</p><h2>Hvad ville du<br><em>ændre på SDU?</em></h2><p>Du behøver ikke have en færdig plan. En samtale, et spørgsmål eller en idé er et godt sted at starte.</p><a class="button-link" href="#kontakt">Fortæl os det <span>↗</span></a></div>
             <div class="join-side">Alle stemmer<br>har en plads.<span>— Talerøret</span></div>
@@ -138,6 +159,21 @@
         toggle.setAttribute('aria-expanded', 'false');
         nav.classList.remove('is-open');
       }));
+
+      const revealItems = document.querySelectorAll('[data-reveal]');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        document.documentElement.classList.add('has-reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14, rootMargin: '0px 0px -24px 0px' });
+        revealItems.forEach((item) => revealObserver.observe(item));
+      }
     </script>
 </body>
 </html>
