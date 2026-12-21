@@ -89,8 +89,8 @@
         <section class="faculty-switcher" id="fakulteter">
             <div class="faculty-copy">
                 <p class="eyebrow"><span class="eyebrow-dot"></span> På tværs af SDU</p>
-                <h2>Hele SDU<br><em>skal kunne høres.</em></h2>
-                <p>Vores fællesskab rummer mange fag og perspektiver. Vælg et fakultet for at besøge dets egen side med egne farver og indhold.</p>
+                <h2>Fem fakulteter.<br><em>Én fælles stemme.</em></h2>
+                <p>Vælg dit fakultet, og se Talerørets budskab med jeres farver og perspektiver.</p>
             </div>
             <div class="faculty-picker">
                 <div class="faculty-choice-grid">
