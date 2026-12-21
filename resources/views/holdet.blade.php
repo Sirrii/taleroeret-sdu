@@ -78,15 +78,63 @@
         </section>
 
         <section class="team-candidates" id="kandidater">
-            <div class="section-label"><span>02</span><span>Kandidater</span></div>
+            <div class="section-label"><span>02</span><span>Kandidater · SDU-valg 2026</span></div>
             <div class="team-candidates-heading">
-                <h2>De stillede op<br><em>for flere stemmer.</em></h2>
-                <p>Bayram, Heena og Samiro stillede op ved fakultetsvalget, men fik ikke en plads i HUM eller SAMF denne gang.</p>
+                <h2>Hele holdet,<br><em>hele SDU.</em></h2>
+                <p>Her er kandidaterne, der stillede op på tværs af fakulteterne og til bestyrelsen. HUM og SAMF fik ikke en plads ved dette valg.</p>
             </div>
-            <div class="candidate-list" aria-label="Kandidater">
-                <article class="candidate-card"><span>KANDIDAT</span><h3>Bayram</h3></article>
-                <article class="candidate-card"><span>HUM · SAMF</span><h3>Heena</h3></article>
-                <article class="candidate-card"><span>HUM · SAMF</span><h3>Samiro</h3></article>
+
+            <div class="candidate-groups">
+                <section class="candidate-group" data-faculty="board" aria-labelledby="candidates-board-title">
+                    <div class="candidate-group-heading"><span>BESTYRELSE</span><h3 id="candidates-board-title">Til bestyrelsen</h3></div>
+                    <ul>
+                        <li><strong>Eren Dönmez</strong><small>Statskundskab · 3. semester</small></li>
+                        <li><strong>Abdul-Aziz Alasadi</strong><small>Statskundskab · 3. semester · nuværende formand</small></li>
+                    </ul>
+                </section>
+
+                <section class="candidate-group" data-faculty="hum" aria-labelledby="candidates-hum-title">
+                    <div class="candidate-group-heading"><span>HUM</span><h3 id="candidates-hum-title">Humaniora</h3></div>
+                    <p class="candidate-result">Ingen plads i Akademisk Råd denne gang</p>
+                    <ul>
+                        <li><strong>Samiro Abuukar Hasan Muuse</strong><small>Audiologopædi · 5. semester</small></li>
+                    </ul>
+                </section>
+
+                <section class="candidate-group" data-faculty="nat" aria-labelledby="candidates-nat-title">
+                    <div class="candidate-group-heading"><span>NAT</span><h3 id="candidates-nat-title">Naturvidenskab</h3></div>
+                    <ul>
+                        <li><strong>Josef Abou Chleih</strong><small>FKF, Farmaci · 5. semester</small></li>
+                    </ul>
+                </section>
+
+                <section class="candidate-group" data-faculty="samf" aria-labelledby="candidates-samf-title">
+                    <div class="candidate-group-heading"><span>SAMF</span><h3 id="candidates-samf-title">Samfundsvidenskab</h3></div>
+                    <p class="candidate-result">Ingen plads i Akademisk Råd denne gang</p>
+                    <ul>
+                        <li><strong>Bayram Ali Demirel</strong><small>(HA) Jura · 5. semester</small></li>
+                        <li><strong>Heena Sarwari</strong><small>Jura · 9. semester · 3. semester på kandidaten</small></li>
+                    </ul>
+                </section>
+
+                <section class="candidate-group" data-faculty="sund" aria-labelledby="candidates-sund-title">
+                    <div class="candidate-group-heading"><span>SUND</span><h3 id="candidates-sund-title">Sundhedsvidenskab</h3></div>
+                    <ul>
+                        <li><strong>Ali Hamza</strong><small>Medicin · 3. semester</small></li>
+                        <li><strong>Visar Krasniqi</strong><small>Medicin · 9. semester · nuværende bestyrelsesmedlem</small></li>
+                        <li><strong>Abdulaziz Kabbara</strong><small>Medicin · 6. semester</small></li>
+                        <li><strong>Amar El Chiekh Khalil</strong><small>Medicin · 10. semester · nuværende bestyrelsesmedlem</small></li>
+                        <li><strong>Mohamad Gomaa</strong><small>Farmaci · 10. semester</small></li>
+                    </ul>
+                </section>
+
+                <section class="candidate-group" data-faculty="tek" aria-labelledby="candidates-tek-title">
+                    <div class="candidate-group-heading"><span>TEK</span><h3 id="candidates-tek-title">Tekniske Fakultet</h3></div>
+                    <ul>
+                        <li><strong>Eddy Ezequiel Mutumane</strong><small>Diplomingeniør i maskinteknik · 3. semester</small></li>
+                        <li><strong>Bashir Muhdi</strong><small>Softwareteknologi · 5. semester</small></li>
+                    </ul>
+                </section>
             </div>
         </section>
 
