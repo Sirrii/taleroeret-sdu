@@ -24,6 +24,7 @@
             <a href="#maerkesager">Det kæmper vi for</a>\n            <a href="#fakulteter">Fakulteter</a>
             <a href="#om-os">Hvem er vi?</a>
             <a href="#vaer-med">Vær med</a>
+            <a class="nav-cta nav-cta-team" href="{{ route('holdet') }}">Mød holdet <span aria-hidden="true">↗</span></a>
             <a class="nav-cta" href="#kontakt">Tag fat i os <span aria-hidden="true">↗</span></a>
         </nav>
     </header>

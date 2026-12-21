@@ -22,6 +22,7 @@
         <nav class="faculty-nav" aria-label="Hovedmenu">
             <a href="{{ route('home') }}#maerkesager">Mærkesager</a>
             <a href="{{ route('home') }}#vaer-med">Vær med</a>
+            <a class="nav-cta nav-cta-team" href="{{ route('holdet') }}">Mød holdet ↗</a>
             <a class="nav-cta" href="{{ route('home') }}#kontakt">Tag fat i os ↗</a>
         </nav>
     </header>
