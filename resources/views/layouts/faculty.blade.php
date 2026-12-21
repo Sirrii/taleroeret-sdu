@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500,30,1;9..144,600,30,1;9..144,700,30,1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('css/taleroeret.css') }}">
-    <link rel="stylesheet" href="{{ asset('css/fakulteter.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/fakulteter.css') }}?v=20261222-1">
 </head>
 <body class="faculty-page" style="--faculty-bg: {{ $faculty['background'] }}; --faculty-ink: {{ $faculty['ink'] }}; --faculty-accent: {{ $faculty['accent'] }};">
     <a class="skip-link" href="#indhold">Gå til indhold</a>
