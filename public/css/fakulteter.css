@@ -40,3 +40,21 @@
 .faculty-hero-art{min-height:330px}
 @media(max-width:950px){.faculty-copy{grid-template-columns:1fr;grid-template-areas:"eyebrow" "heading" "copy";row-gap:18px}.faculty-copy h2{font-size:clamp(48px,8vw,68px)}.faculty-picker{margin-top:28px}.faculty-switcher .faculty-choice-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.faculty-switcher{padding:64px var(--gutter) 68px}.faculty-copy h2{font-size:clamp(43px,11vw,61px)}.faculty-copy>p:last-child{font-size:12px}.faculty-switcher .faculty-choice-grid{grid-template-columns:1fr 1fr;gap:7px}.faculty-switcher .faculty-choice{min-height:125px;padding:15px}.faculty-switcher .faculty-choice strong{font-size:16px}.faculty-switcher .faculty-footnote{text-align:left;line-height:1.5}.faculty-hero-art{min-height:275px}}
+
+
+/* Faculty pages: navigation and scale */
+.faculty-top-nav{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--cream);border-bottom:1px solid rgba(64,38,56,.16)}
+.faculty-top-link{min-width:0;min-height:58px;padding:10px 14px;display:flex;align-items:center;justify-content:center;gap:12px;border-right:1px solid rgba(64,38,56,.1);border-bottom:3px solid transparent;color:var(--plum);transition:background-color .18s ease,border-color .18s ease}
+.faculty-top-link:last-child{border-right:0}
+.faculty-top-link>span{font-size:9px;font-weight:700;letter-spacing:.14em;opacity:.7}
+.faculty-top-link>strong{font-size:11px;font-weight:600;white-space:nowrap}
+.faculty-top-link:hover{background:var(--paper)}
+.faculty-top-link.is-current{background:var(--tab-bg);color:var(--tab-ink);border-bottom-color:var(--tab-accent)}
+.faculty-content{padding:clamp(62px,6vw,90px) var(--gutter) clamp(72px,7vw,105px)}
+.faculty-content-heading{grid-template-columns:minmax(0,1.1fr) minmax(280px,.8fr);max-width:1320px}
+.faculty-content-heading h2{font-size:clamp(46px,5vw,76px)}
+.faculty-causes{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.3vw,20px)}
+.faculty-causes article{min-height:270px;padding:clamp(20px,2vw,28px)}
+.faculty-causes h3{font-size:clamp(27px,2.4vw,36px)}
+@media(max-width:850px){.faculty-top-nav{position:sticky;top:0;display:flex;overflow-x:auto;scrollbar-width:thin}.faculty-top-link{flex:1 0 145px;justify-content:flex-start}.faculty-content-heading{grid-template-columns:1fr;gap:16px}.faculty-causes{grid-template-columns:1fr 1fr}.faculty-causes article{min-height:240px}}
+@media(max-width:600px){.faculty-top-link{flex:1 0 116px;min-height:52px;padding:8px 11px;gap:8px}.faculty-top-link>strong{font-size:10px}.faculty-content-heading h2{font-size:clamp(44px,11vw,62px)}.faculty-causes{grid-template-columns:1fr}.faculty-causes article{min-height:205px}}
