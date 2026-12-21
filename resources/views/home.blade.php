@@ -85,6 +85,30 @@
             </div>
         </section>
 
+        <section class="faculty-switcher" id="fakulteter" data-faculty="hum">
+            <div class="faculty-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> På tværs af SDU</p>
+                <h2>Hele SDU<br><em>skal kunne høres.</em></h2>
+                <p>Vores fællesskab rummer mange fag og perspektiver. Vælg dit fakultet, og se det i Talerørets farver.</p>
+            </div>
+            <div class="faculty-picker">
+                <div class="faculty-tabs" role="tablist" aria-label="Vælg fakultet">
+                    <button class="faculty-tab" id="faculty-tab-hum" type="button" role="tab" aria-selected="true" aria-controls="faculty-panel" tabindex="0" data-faculty="hum">HUM</button>
+                    <button class="faculty-tab" id="faculty-tab-nat" type="button" role="tab" aria-selected="false" aria-controls="faculty-panel" tabindex="-1" data-faculty="nat">NAT</button>
+                    <button class="faculty-tab" id="faculty-tab-samf" type="button" role="tab" aria-selected="false" aria-controls="faculty-panel" tabindex="-1" data-faculty="samf">SAMF</button>
+                    <button class="faculty-tab" id="faculty-tab-sund" type="button" role="tab" aria-selected="false" aria-controls="faculty-panel" tabindex="-1" data-faculty="sund">SUND</button>
+                    <button class="faculty-tab" id="faculty-tab-tek" type="button" role="tab" aria-selected="false" aria-controls="faculty-panel" tabindex="-1" data-faculty="tek">TEK</button>
+                </div>
+                <div class="faculty-panel" id="faculty-panel" role="tabpanel" aria-labelledby="faculty-tab-hum" tabindex="0" aria-live="polite">
+                    <span class="faculty-code" id="faculty-code">HUM · HUMANIORA</span>
+                    <h3 id="faculty-title">Din stemme på Humaniora.</h3>
+                    <p id="faculty-description">Vi vil sikre, at studerende fra Humaniora bliver hørt og inddraget, når beslutninger på SDU påvirker deres studieliv.</p>
+                    <span class="faculty-soundmark" aria-hidden="true">〰</span>
+                </div>
+                <p class="faculty-footnote">Samme fællesskab. Fem fakulteter. Plads til flere stemmer.</p>
+            </div>
+        </section>
+
         <section class="photo-break">
             <div class="photo-caption"><span>ET SDU MED PLADS TIL FLERE</span><span>ODENSE · SØNDERBORG · KOLDING · ESBJERG</span></div>
             <div class="photo-frame">
@@ -118,6 +142,45 @@
         toggle.setAttribute('aria-expanded', 'false');
         nav.classList.remove('is-open');
       }));
+      const facultyTabs = [...document.querySelectorAll('.faculty-tab')];
+      const facultySwitcher = document.querySelector('.faculty-switcher');
+      const facultyPanel = document.querySelector('#faculty-panel');
+      const facultyInfo = {
+        hum: { code: 'HUM · HUMANIORA', name: 'Humaniora' },
+        nat: { code: 'NAT · NATURVIDENSKAB', name: 'Naturvidenskab' },
+        samf: { code: 'SAMF · SAMFUNDSVIDENSKAB', name: 'Samfundsvidenskab' },
+        sund: { code: 'SUND · SUNDHEDSVIDENSKAB', name: 'Sundhedsvidenskab' },
+        tek: { code: 'TEK · TEKNISKE FAKULTET', name: 'Tekniske Fakultet' }
+      };
+      function selectFaculty(tab, moveFocus = false) {
+        const faculty = facultyInfo[tab.dataset.faculty];
+        facultySwitcher.dataset.faculty = tab.dataset.faculty;
+        facultyTabs.forEach((item) => {
+          const selected = item === tab;
+          item.setAttribute('aria-selected', String(selected));
+          item.tabIndex = selected ? 0 : -1;
+        });
+        document.querySelector('#faculty-code').textContent = faculty.code;
+        document.querySelector('#faculty-title').textContent = `Din stemme på ${faculty.name}.`;
+        document.querySelector('#faculty-description').textContent =
+          `Vi vil sikre, at studerende fra ${faculty.name} bliver hørt og inddraget, når beslutninger på SDU påvirker deres studieliv.`;
+        facultyPanel.setAttribute('aria-labelledby', tab.id);
+        if (moveFocus) tab.focus();
+      }
+      facultyTabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => selectFaculty(tab));
+        tab.addEventListener('keydown', (event) => {
+          let nextIndex;
+          if (event.key === 'ArrowRight') nextIndex = (index + 1) % facultyTabs.length;
+          if (event.key === 'ArrowLeft') nextIndex = (index - 1 + facultyTabs.length) % facultyTabs.length;
+          if (event.key === 'Home') nextIndex = 0;
+          if (event.key === 'End') nextIndex = facultyTabs.length - 1;
+          if (nextIndex !== undefined) {
+            event.preventDefault();
+            selectFaculty(facultyTabs[nextIndex], true);
+          }
+        });
+      });
     </script>
 </body>
 </html>
